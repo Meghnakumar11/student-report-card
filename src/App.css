@@ -1,0 +1,111 @@
+/* Background */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #dbeafe, #e0f2fe); /* light blue */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main container */
+.container {
+  width: 650px;
+  margin: 40px auto;
+  text-align: center;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+h1 {
+  font-family: sans-serif;
+  margin-bottom: 20px;
+  color: #1e3a8a;
+}
+
+/* Form */
+form {
+  margin-bottom: 20px;
+}
+
+input {
+  margin: 8px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #3b82f6;
+}
+
+/* Button */
+button {
+  padding: 8px 15px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #2563eb;
+}
+
+/* Stats */
+.stats {
+  margin: 20px 0;
+  display: flex;
+  justify-content: space-around;
+  font-weight: bold;
+  background: #f1f5f9;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+/* Table Header */
+thead {
+  background-color: #3b82f6;
+  color: white;
+}
+
+th {
+  padding: 12px;
+}
+
+/* Table Rows */
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Zebra rows */
+tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+/* Hover effect */
+tbody tr:hover {
+  background-color: #e0f2fe;
+  transition: 0.2s;
+}
+
+/* Input inside table */
+td input {
+  width: 60px;
+  text-align: center;
+}
